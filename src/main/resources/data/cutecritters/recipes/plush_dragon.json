@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AB",
+    "BC"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:purple_wool"
+    },
+    "B": {
+      "item": "minecraft:yellow_wool"
+    },
+    "C": {
+      "item": "cutecritters:critter_cookie"
+    }
+  },
+  "result": {
+    "item": "cutecritters:plush_dragon",
+    "count": 1
+  }
+}

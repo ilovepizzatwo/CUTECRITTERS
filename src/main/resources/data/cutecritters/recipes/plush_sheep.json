@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AB",
+    "BC"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:white_wool"
+    },
+    "B": {
+      "item": "minecraft:light_blue_wool"
+    },
+    "C": {
+      "item": "cutecritters:critter_cookie"
+    }
+  },
+  "result": {
+    "item": "cutecritters:plush_sheep",
+    "count": 1
+  }
+}
