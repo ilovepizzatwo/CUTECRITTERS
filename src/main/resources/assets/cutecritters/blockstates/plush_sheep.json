@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cutecritters:block/plush_sheep"
+    },
+    "facing=east": {
+      "model": "cutecritters:block/plush_sheep",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cutecritters:block/plush_sheep",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cutecritters:block/plush_sheep",
+      "y": 270
+    }
+  }
+}
