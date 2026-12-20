@@ -1,0 +1,33 @@
+{
+  "parent": "cutecritters:root",
+  "display": {
+    "icon": {
+      "item": "cutecritters:plush_fox"
+    },
+    "title": {
+      "translate": "advancement.cutecritters.cute_plush.title"
+    },
+    "description": {
+      "translate": "advancement.cutecritters.cute_plush.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cutecritters:plush_fox",
+              "cutecritters:plush_sheep",
+              "cutecritters:plush_dragon"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

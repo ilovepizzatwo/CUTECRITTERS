@@ -1,0 +1,31 @@
+{
+  "parent": "cutecritters:root",
+  "display": {
+    "icon": {
+      "item": "cutecritters:critter_collar"
+    },
+    "title": {
+      "translate": "advancement.cutecritters.cute_collar.title"
+    },
+    "description": {
+      "translate": "advancement.cutecritters.cute_collar.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cutecritters:critter_collar"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
