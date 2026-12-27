@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cutecritters:block/plush_dragon"
+    },
+    "facing=east": {
+      "model": "cutecritters:block/plush_dragon",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cutecritters:block/plush_dragon",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cutecritters:block/plush_dragon",
+      "y": 270
+    }
+  }
+}
